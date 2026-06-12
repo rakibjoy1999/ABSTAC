@@ -2,127 +2,329 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Original Research Article - Biliary Atresia</title>
+<title>Advanced Invoice System Pro</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <style>
-    body {
-        margin: 0;
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        background: linear-gradient(135deg, #0f172a, #1e293b);
-        color: #e2e8f0;
-    }
+body{
+font-family:Times New Roman;
+background:#f2f2f2;
+padding:20px;
+}
 
-    .container {
-        max-width: 1100px;
-        margin: auto;
-        padding: 40px 20px;
-    }
+.container{
+max-width:900px;
+margin:auto;
+background:#fff;
+padding:20px;
+border:2px solid #000;
+}
 
-    .header {
-        text-align: center;
-        padding: 30px;
-        border-radius: 20px;
-        background: rgba(255, 255, 255, 0.08);
-        backdrop-filter: blur(12px);
-        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
-    }
+.header{
+display:flex;
+gap:10px;
+align-items:center;
+border-bottom:2px solid #000;
+padding-bottom:10px;
+}
 
-    .header h1 {
-        font-size: 26px;
-        margin-bottom: 10px;
-        color: #38bdf8;
-    }
+.header img{
+width:120px;
+height:120px;
+object-fit:cover;
+}
 
-    .header h2 {
-        font-size: 18px;
-        font-weight: 400;
-        color: #cbd5f5;
-    }
+input,button{
+padding:8px;
+margin:5px 0;
+width:100%;
+}
 
-    .meta {
-        margin-top: 10px;
-        font-size: 14px;
-        color: #94a3b8;
-    }
+button{
+background:#000;
+color:#fff;
+border:none;
+cursor:pointer;
+}
 
-    .card {
-        margin-top: 25px;
-        padding: 25px;
-        border-radius: 20px;
-        background: rgba(255, 255, 255, 0.07);
-        backdrop-filter: blur(10px);
-        box-shadow: 0 6px 25px rgba(0,0,0,0.25);
-    }
+.flex{display:flex;gap:10px;}
+.small{width:50%;}
 
-    .section-title {
-        font-size: 20px;
-        margin-bottom: 10px;
-        color: #60a5fa;
-        border-left: 4px solid #38bdf8;
-        padding-left: 10px;
-    }
+.receipt{
+margin-top:20px;
+padding:15px;
+border:1px solid #000;
+background:#fff;
+}
 
-    p {
-        line-height: 1.7;
-        font-size: 15px;
-        color: #e5e7eb;
-    }
+.center{text-align:center;}
 
-    .authors {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 15px;
-        margin-top: 20px;
-    }
+#receiptLogo{
+width:120px;
+height:120px;
+object-fit:cover;
+}
 
-    .author {
-        padding: 15px;
-        border-radius: 15px;
-        background: rgba(255, 255, 255, 0.06);
-    }
+.item-row{
+display:flex;
+gap:5px;
+margin-bottom:5px;
+}
 
-    .tag {
-        display: inline-block;
-        padding: 4px 10px;
-        margin-top: 10px;
-        background: #0ea5e9;
-        border-radius: 999px;
-        font-size: 12px;
-        color: white;
-    }
+.item-row input{flex:1;}
+.item-row button{width:60px;}
 
-    .keywords span {
-        display: inline-block;
-        background: rgba(56,189,248,0.15);
-        border: 1px solid rgba(56,189,248,0.3);
-        padding: 6px 10px;
-        margin: 5px;
-        border-radius: 20px;
-        font-size: 12px;
-    }
+.history{
+margin-top:10px;
+padding:10px;
+border:1px dashed #000;
+background:#fafafa;
+cursor:pointer;
+}
 
-    .footer {
-        text-align: center;
-        margin-top: 30px;
-        font-size: 13px;
-        color: #94a3b8;
-    }
+.qr-box{
+text-align:left;
+margin-top:10px;
+}
+
+#qrcode{
+display:inline-block;
+}
+
+.section{
+border-top:1px solid #000;
+margin-top:10px;
+padding-top:10px;
+}
+
+.small-text{
+font-size:13px;
+line-height:1.5;
+}
 </style>
 </head>
+
 <body>
 
 <div class="container">
 
-    <div class="header">
-        <h1>Correlation of Preoperative APRI and GGT with Postoperative Outcomes in Biliary Atresia</h1>
-        <h2>Original Research Article | Vol 1, Issue 1 | 2026 | Pages 1–7</h2>
-      
-    </div>
-ABSTRACT
-Background: Biliary atresia (BA) is a progressive fibro-obliterative cholangiopathy of infancy, leading to cholestasis, rapid liver fibrosis, cirrhosis, and liver failure if untreated. Kasai portoenterostomy (KPE) remains the primary surgical intervention, but postoperative outcomes vary. Non-invasive preoperative markers such as the Aspartate Aminotransferase-to-Platelet Ratio Index (APRI) and gamma-glutamyl transpeptidase (GGT) may provide prognostic insights regarding postoperative jaundice clearance and native liver survival (NLS). Objective: This study aimed to evaluate the correlation between preoperative APRI and GGT levels and postoperative outcomes in infants undergoing KPE for BA. Methods: A prospective observational study was conducted in 22 infants with confirmed BA at MAG Osmani Medical College Hospital, Sylhet, Bangladesh, from January 2024 to December 2025. Preoperative clinical assessment, laboratory investigations, and imaging were performed. APRI and GGT were measured prior to surgery. All patients underwent KPE and were followed at 2 weeks, 1, 3, 6, and 12 months postoperatively. Primary outcomes included jaundice clearance and native liver survival at six months. Data were analyzed using SPSS, with correlations assessed via Pearson or Spearman methods; p < 0.05 was considered significant. Results: Mean preoperative APRI and GGT were 1.56 ± 1.23 and 1068.41 ± 744.22 U/L, respectively. Higher preoperative APRI and GGT were associated with persistent postoperative jaundice and lower NLS. At six months, 45.5% of infants achieved jaundice clearance, showing significantly lower APRI, GGT, and bilirubin levels. APRI demonstrated a moderate positive correlation with postoperative bilirubin (r = 0.421). Conclusion: Elevated preoperative APRI and GGT are associated with poorer postoperative outcomes in BA. Combined assessment of these markers provides a practical, non-invasive, and cost-effective tool for risk stratification, surgical timing optimization, and family counseling.
+<div class="header">
+<img id="logoPreview" src="logo.png">
+<div>
+<h2>BD Medical Research and Consultancy</h2>
+<p>Professional Journal Invoice System</p>
+</div>
+</div>
 
-Keywords: Biliary atresia, Kasai portoenterostomy, APRI, GGT, jaundice clearance, native liver survival.
+<input id="receiptNo" placeholder="Receipt No">
+<input list="clients" id="name" placeholder="Client Name" oninput="showHistory()">
+<datalist id="clients"></datalist>
 
+<div id="historyBox" class="history"></div>
 
-    <d
+<div class="flex">
+<input class="small" id="contract" placeholder="Contract Amount" oninput="calcDue()">
+<input class="small" id="paid" placeholder="Paid Amount" oninput="calcDue()">
+</div>
+
+<input id="amount" placeholder="Payment Amount">
+<input id="amountText" placeholder="Amount in Words">
+<input id="purpose" placeholder="Purpose">
+<input type="date" id="date">
+
+<h4>Article Titles</h4>
+<div id="items"></div>
+<button onclick="addItem()">+ Add Article</button>
+
+<p>Logo:</p>
+<input type="file" onchange="loadLogo(event)">
+
+<p>Signature:</p>
+<input type="file" onchange="loadSign(event)">
+
+<button onclick="generateReceipt()">Generate Invoice</button>
+<button onclick="window.print()">Print</button>
+<button onclick="downloadPDF()">Download PDF</button>
+
+<!-- RECEIPT -->
+<div class="receipt" id="receipt">
+
+<div class="center">
+<img id="receiptLogo" src="logo.png">
+<h2>BD Medical Research and Consultancy</h2>
+<h3>JOURNAL INVOICE / MONEY RECEIPT</h3>
+</div>
+
+<hr>
+
+<p><b>Receipt No:</b> <span id="rNo"></span></p>
+<p><b>Date:</b> <span id="rDate"></span></p>
+
+<hr>
+
+<p><b>Client:</b> <span id="rName"></span></p>
+<p><b>Purpose:</b> <span id="rPurpose"></span></p>
+
+<p><b>Articles:</b></p>
+<ul id="rArticles"></ul>
+
+<p><b>Contract:</b> <span id="rContract"></span></p>
+<p><b>Paid:</b> <span id="rPaid"></span></p>
+<p><b>Due:</b> <span id="rDue"></span></p>
+<p><b>Payment:</b> <span id="rAmount"></span></p>
+<p><b>Words:</b> <span id="rWords"></span></p>
+
+<!-- PAYMENT INFO -->
+<div class="section small-text">
+<h3>Payment Information</h3>
+<p><b>bKash:</b> +8801302519517</p>
+<p><b>Nagad:</b> +8801302519517</p>
+<p><b>Bank:</b> Islami Bank Bangladesh PLC</p>
+<p>Green Road Sub-Branch, Elephant Road</p>
+<p><b>A/C Name:</b> Md. Rakibul Hasan</p>
+<p><b>A/C No:</b> 20507840200144704</p>
+
+<p><b>Notes:</b> Thank you for choosing BD Medical Research & Consultancy. Please mention the Invoice Number while making payment and send transaction details for verification.</p>
+</div>
+
+<!-- TERMS -->
+<div class="section small-text">
+<h3>Terms & Conditions</h3>
+<p>• Advance payment is non-refundable.</p>
+<p>• Remaining due must be paid before final delivery.</p>
+<p>• Publication timeline depends on journal policy.</p>
+</div>
+
+<hr>
+
+<div class="qr-box">
+<h4>QR Code</h4>
+<div id="qrcode"></div>
+</div>
+
+<br>
+
+<p><b>Received By:</b> Rakib Joy</p>
+<img id="signPreview" style="width:120px;display:none;">
+
+</div>
+
+</div>
+
+<script>
+let invoices = JSON.parse(localStorage.getItem("invoices")||"[]");
+
+window.onload = ()=>{
+document.getElementById("receiptNo").value = getNextReceiptNo();
+addItem();
+updateClients();
+};
+
+function getNextReceiptNo(){
+return "INV-" + (invoices.length + 1).toString().padStart(5,"0");
+}
+
+function addItem(){
+let div=document.createElement("div");
+div.className="item-row";
+div.innerHTML=`
+<input placeholder="Article Title">
+<button onclick="this.parentElement.remove()">X</button>
+`;
+document.getElementById("items").appendChild(div);
+}
+
+function getItems(){
+return [...document.querySelectorAll("#items input")]
+.map(i=>i.value).filter(v=>v);
+}
+
+function loadLogo(e){
+let url = URL.createObjectURL(e.target.files[0]);
+document.getElementById("logoPreview").src = url;
+document.getElementById("receiptLogo").src = url;
+}
+
+function loadSign(e){
+let img=document.getElementById("signPreview");
+img.src=URL.createObjectURL(e.target.files[0]);
+img.style.display="block";
+}
+
+function saveInvoice(data){
+invoices.push(data);
+localStorage.setItem("invoices",JSON.stringify(invoices));
+}
+
+function calcDue(){
+let c=+document.getElementById("contract").value||0;
+let p=+document.getElementById("paid").value||0;
+document.getElementById("amount").value=p;
+}
+
+function generateQR(no,name,paid,due){
+document.getElementById("qrcode").innerHTML="";
+new QRCode(document.getElementById("qrcode"),{
+text:`Invoice:${no} | ${name} | Paid:${paid} | Due:${due}`,
+width:120,
+height:120
+});
+}
+
+function generateReceipt(){
+let name=document.getElementById("name").value;
+if(!name) return alert("Client required");
+
+let contract=+document.getElementById("contract").value||0;
+let paid=+document.getElementById("paid").value||0;
+let due=contract-paid;
+let items=getItems();
+let no=document.getElementById("receiptNo").value;
+
+document.getElementById("rNo").innerText=no;
+document.getElementById("rName").innerText=name;
+document.getElementById("rDate").innerText=document.getElementById("date").value;
+document.getElementById("rContract").innerText=contract;
+document.getElementById("rPaid").innerText=paid;
+document.getElementById("rDue").innerText=due;
+document.getElementById("rAmount").innerText=paid;
+document.getElementById("rWords").innerText=document.getElementById("amountText").value;
+document.getElementById("rPurpose").innerText=document.getElementById("purpose").value;
+
+let ul=document.getElementById("rArticles");
+ul.innerHTML="";
+items.forEach(i=>{
+let li=document.createElement("li");
+li.innerText=i;
+ul.appendChild(li);
+});
+
+generateQR(no,name,paid,due);
+saveInvoice({no,name,paid,contract,due});
+document.getElementById("receiptNo").value=getNextReceiptNo();
+}
+
+function downloadPDF(){
+const { jsPDF } = window.jspdf;
+
+html2canvas(document.getElementById("receipt"),{scale:3}).then(canvas=>{
+let imgData = canvas.toDataURL("image/png");
+let pdf = new jsPDF("p","mm","a4");
+
+let pageWidth = 210;
+let margin = 10;
+
+let imgWidth = pageWidth - margin*2;
+let imgHeight = (canvas.height * imgWidth) / canvas.width;
+
+pdf.addImage(imgData,"PNG",margin,margin,imgWidth,imgHeight);
+pdf.save("BD_Medical_Invoice.pdf");
+});
+}
+</script>
+
+</body>
 </html>
